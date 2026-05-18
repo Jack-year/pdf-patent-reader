@@ -1,0 +1,9 @@
+# 专利索引数据库（含本地路径，不适合公开）
+index/patent_index.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Tesseract
+*.traineddata
